@@ -1,0 +1,12 @@
+Metadata-Version: 2.1
+Name: Mypackage
+Version: 0.1
+Summary: EDSA example python package
+Home-page: http
+Author: Ochede Faith
+Author-email: ochedefaith@gmail.com
+License: MIT
+Requires-Dist: numpy
+
+# mypackage
+This library was created as an example on how to publish your own python package
